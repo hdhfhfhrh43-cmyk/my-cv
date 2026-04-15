@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>السيرة الذاتية</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: url("karam.jpg") center/cover no-repeat fixed;
+}
+
+/* طبقة تغميق الخلفية */
+.overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.411);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* الحاوية الرئيسية */
+.cv {
+  width: 900px;
+  display: flex;
+  background: rgba(255, 255, 255, 0.253);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgb(0, 0, 0);
+}
+
+/* الشريط الجانبي */
+.sidebar {
+  width: 35%;
+  background: linear-gradient(135deg, #1f4b99, #2c7be5);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.sidebar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.sidebar p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.contact {
+  margin-top: 20px;
+  text-align: right;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* المحتوى الرئيسي */
+.main {
+  width: 65%;
+  padding: 30px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section h3 {
+  color: #2c7be5;
+  border-right: 4px solid #2c7be5;
+  padding-right: 10px;
+  margin-bottom: 10px;
+}
+
+p, li {
+  color: #333;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+ul {
+  padding-right: 18px;
+}
+
+/* شريط صغير للفصل */
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 15px 0;
+}
+
+/* تجاوب */
+@media (max-width: 768px) {
+  .cv {
+    flex-direction: column;
+    width: 100%;
+  }
+  .sidebar, .main {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <div class="cv">
+
+    <!-- الجانب الأيسر -->
+    <div class="sidebar">
+      <img src="karam.jpg" alt="الصورة الشخصية">
+      <h2>[كرم عزام احمد الطعاني]</h2>
+      <p>[IT]</p>
+
+      <div class="contact">
+        📞 [0792193974] <br>
+        ✉️ [m.karam.owner@gmail.com] <br>
+        📍 [اربد]
+      </div>
+    </div>
+
+    <!-- المحتوى -->
+    <div class="main">
+
+      <div class="section">
+        <h3>الهدف الوظيفي</h3>
+        <p>
+          خريج جديد في تخصص [IT] أسعى للحصول على فرصة عمل لتطوير مهاراتي والمساهمة في بيئة عمل احترافية.
+        </p>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <h3>التعليم</h3>
+        <p>
+          [مدرسة عمار بن ياسر الثانوية للبنين] – [اربد]<br>
+           BTEC Level 3 [IT]<br>
+          [2023 - 2026]
+        </p>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <h3>المهارات</h3>
+        <ul>
+          <li>Microsoft Office</li>
+          <li>العمل ضمن فريق</li>
+          <li>التعلم السريع</li>
+          <li>حل المشكلات</li>
+          <li>Software developer (Python)</li>
+          <li>UI/UX designer</li>
+          <li>Web developer</li>
+        </ul>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <h3>الدورات</h3>
+        <ul>
+          <li>[IT student at level 1] - [Pearson]</li>
+          <li>[IT student at level 2] - [Pearson]</li>
+          <li>[IT student at level 3] - [Pearson]</li>
+        </ul>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <h3>اللغات</h3>
+        <ul>
+          <li>العربية: اللغة الأم</li>
+          <li>الإنجليزية: جيد </li>
+        </ul>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <h3>مشروع التخرج</h3>
+        <p>
+          <b>اسم المشروع:</b> [مشروع حل مشكلة ادارة بطولة كلية عن طريق عمل برنامج بلغة بايثون ]<br>
+          <b>الوصف:</b> [لقد صممت وطورت برنامج لتسجيل المشاركين في بطولة الكلية، وإضافة المسابقات التي سوف يشاركون بها، وتسجيل النقاط، وعرض نتائج البطولة]
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
